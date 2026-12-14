@@ -3036,6 +3036,18 @@
                 <p class="tags">Product · UI/UX</p>
               </div>
             </div>
+
+            <div class="project-card" tabindex="0" role="button" aria-label="Open Resume Job Matcher case study"
+              onclick="openCaseStudy(7)">
+              <div class="project-card-cover">
+                <span>RESUME AI</span>
+              </div>
+              <div class="project-card-info">
+                <h4>Resume Job Matcher</h4>
+                <p class="tags">AI · NLP · Python · RAG</p>
+              </div>
+            </div>
+
           </div>
         </div>
       </div>
@@ -3314,7 +3326,34 @@
           type: 'Product design', role: 'Product & UI/UX Designer', tools: '', duration: '', problem: '',
           process: 'Collaborated on requirements analysis, turned ideas into design solutions, and worked with team members across product design and development.',
           solution: 'Designed user interfaces and page structures for product experiences and contributed to the ideation of digital products. Took part in activities connected to science and technology parks.', result: '', reflection: ''
+        },
+
+        {
+          title: 'Resume Job Matcher',
+          cover: '',
+          images: [],
+          links: [
+            {
+              label: 'View on GitHub',
+              url: 'https://github.com/Shadabino0/resume-job-matcher'
+            }
+          ],
+          type: 'AI-powered Job Matching System',
+          role: 'AI Developer',
+          tools: 'Python, Ollama, Qwen2.5, Sentence Transformers, BM25',
+          duration: 'Personal Project',
+
+          problem: 'Finding relevant job opportunities can be time-consuming, especially when job descriptions and resumes are written in different languages. Manual comparison also makes it difficult to consistently identify matching skills and requirements.',
+
+          process: 'Built a pipeline to process Persian and English job postings, extract required and optional skills using a local LLM, and compare job descriptions with a resume using semantic and lexical retrieval techniques.',
+
+          solution: 'Developed a hybrid resume-job matching system that ranks job postings based on their relevance to a candidate’s resume. The system combines language-model-based information extraction with embedding-based semantic similarity and keyword-based retrieval.',
+
+          result: 'Ranks job opportunities and presents the top 10 most relevant matches, helping users identify positions that better align with their skills and experience and at the end with adding qwen2.5-7b-local we can ask about job positions and model base on our documents can genrate an answer.',
+
+          reflection: 'This project strengthened my understanding of LLM integration, prompt engineering, structured information extraction, multilingual embeddings, and hybrid information retrieval.'
         }
+
       ];
       document.querySelectorAll('.project-card').forEach(function (c, i) {
         var s = caseStudies[i];
